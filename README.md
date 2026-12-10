@@ -54,3 +54,17 @@ The homelab uses an AT&T Gateway connected to a TP-Link Deco BE63 mesh router. B
 - DNS management and remote connectivity
 - Self-hosting and maintaining services
 - Infrastructure security and documentation
+
+## AI Usage and Project Authenticity
+
+All planning, architecture design, configuration, implementation, and deployment of this homelab were completed independently through hands-on experimentation, personal research, technical documentation, and educational resources.
+
+Artificial intelligence (AI) was not used to design, build, or configure the homelab. Its use was limited to occasional troubleshooting assistance and helping organize, format, and refine the written documentation, including the README files throughout this repository.
+
+The infrastructure and its implementation reflect my own technical decisions, practical experience, and understanding of the technologies involved.
+
+## Learning Resources
+
+Throughout the development of this homelab, I utilized various educational videos, tutorials, and technical documentation to expand my understanding of Linux, networking, Docker, and self-hosted services.
+
+In the future, I plan to expand this section with links to the videos, tutorials, and other resources that I found particularly helpful while building and configuring my homelab. This will provide credit to the creators who contributed to my learning and serve as a reference for others interested in building similar infrastructure.
